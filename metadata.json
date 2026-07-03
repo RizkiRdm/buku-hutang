@@ -1,0 +1,6 @@
+{
+  "name": "BukuUtang",
+  "description": "Aplikasi pencatat piutang pribadi dan warung yang offline-first, minimalis, dan cepat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
